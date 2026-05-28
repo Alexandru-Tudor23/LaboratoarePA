@@ -1,0 +1,5 @@
+S-a ordonat un vector de 1 000 000 elemente.
+
+Durata MergeSort:  195.3 ms
+Durata QuickSort1: 133.6 ms
+Durata QuickSort2: 124.6 ms
